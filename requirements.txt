@@ -1,0 +1,6 @@
+flask
+pandas
+numpy>=1.26,<2
+scikit-learn
+scikit-surprise
+apscheduler

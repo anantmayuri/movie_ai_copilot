@@ -1,0 +1,99 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, Segoe UI, Roboto, sans-serif;
+  background: #0f1419;
+  color: #e7ecf3;
+  line-height: 1.5;
+}
+
+.hero {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 1.5rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+}
+
+.lead {
+  color: #c5d0db;
+  margin-bottom: 2rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: 1px solid #3d4a5c;
+  color: #e7ecf3;
+  background: #1a222c;
+}
+
+.btn.primary {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+.panel {
+  max-width: 420px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: #1a222c;
+  border-radius: 12px;
+  border: 1px solid #2a3441;
+}
+
+.panel h1 {
+  margin-top: 0;
+}
+
+.panel form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: #c5d0db;
+}
+
+.panel input {
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #3d4a5c;
+  background: #121820;
+  color: #e7ecf3;
+}
+
+.panel .btn.full {
+  width: 100%;
+  cursor: pointer;
+  margin-top: 0.25rem;
+}
+
+.error {
+  color: #f87171;
+  margin-bottom: 1rem;
+}
+
+.muted {
+  color: #9aa7b2;
+  font-size: 0.9rem;
+}
+
+.muted a {
+  color: #93c5fd;
+}

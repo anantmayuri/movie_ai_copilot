@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your recommendations</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <strong>Movie AI Copilot</strong>
+      <span class="who">Hi, {{ username }}</span>
+    </div>
+    <div class="topbar-right">
+      <span id="profileSummary" class="muted"></span>
+      <form method="post" action="{{ url_for('logout') }}">
+        <button type="submit" class="btn ghost">Log out</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="banner" id="modeBanner"></section>
+
+    <section>
+      <h2>For you</h2>
+      <p class="section-hint">Hover a card for title, year, and genres. No poster images (dataset has no URLs).</p>
+      <div id="recoGrid" class="grid"></div>
+      <p id="recoStatus" class="muted"></p>
+    </section>
+
+    <section>
+      <h2>Rate movies</h2>
+      <p class="section-hint">Pick a rating (1–5). After <strong>{{ cold_start_min }}</strong> ratings, we switch from popular to <strong>SVD</strong>.</p>
+      <div id="browseGrid" class="grid browse"></div>
+      <p id="browseStatus" class="muted"></p>
+    </section>
+  </main>
+
+  <script>
+    window.__COLD_MIN__ = {{ cold_start_min }};
+  </script>
+  <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

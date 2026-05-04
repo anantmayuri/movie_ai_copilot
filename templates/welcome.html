@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie AI Copilot — Welcome</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='landing.css') }}" />
+</head>
+<body>
+  <div class="hero">
+    <h1>Movie AI Copilot</h1>
+    <p class="lead">
+      Sign up or log in. New users see <strong>popular</strong> picks first (cold start).
+      After you rate a few movies, recommendations switch to <strong>SVD</strong> personalization.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="{{ url_for('login') }}">Log in</a>
+      <a class="btn" href="{{ url_for('signup') }}">Sign up</a>
+    </div>
+  </div>
+</body>
+</html>

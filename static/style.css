@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Segoe UI, Roboto, sans-serif;
+  background: #0f1419;
+  color: #e7ecf3;
+  line-height: 1.5;
+}
+
+.header {
+  padding: 1.5rem 1.25rem 0.5rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: #9aa7b2;
+  font-size: 0.95rem;
+}
+
+.panel {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  padding: 1.25rem;
+  background: #1a222c;
+  border-radius: 12px;
+  border: 1px solid #2a3441;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #c5d0db;
+}
+
+input {
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #3d4a5c;
+  background: #121820;
+  color: #e7ecf3;
+  max-width: 12rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.9rem;
+  background: #3b82f6;
+  color: #fff;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.status {
+  min-height: 1.25rem;
+  font-size: 0.9rem;
+  color: #9aa7b2;
+}
+
+.output {
+  margin: 0.5rem 0 0;
+  padding: 1rem;
+  background: #121820;
+  border-radius: 8px;
+  border: 1px solid #2a3441;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.85rem;
+  color: #d1dae6;
+}
